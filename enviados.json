@@ -1,12 +1,4 @@
 {
-"★ DE: señal técnica Neutral|Deere & Company. Antes: Venta.": 1795791084.8956192,
-"★ SAN.MC: señal técnica Neutral|Banco Santander, S.A.. Antes: Compra.": 1795791084.8956192,
-"★ TEF.MC: señal técnica Neutral|Telefónica, S.A.. Antes: Venta.": 1795791084.8956192,
-"★ META: señal técnica Compra|Meta Platforms, Inc.. Antes: Neutral.": 1795799151.5984306,
-"★ AMD: Caro → Sobrevalorado|Advanced Micro Devices, Inc.. Potencial frente al valor razonable: -20%.": 1795799151.5984306,
-"★ QCOM: señal técnica Compra fuerte|QUALCOMM Incorporated. Antes: Compra.": 1795799151.5984306,
-"★ DE: señal técnica Compra|Deere & Company. Antes: Neutral.": 1795799151.5984306,
-"★ FCX: Razonable → Sobrevalorado|Freeport-McMoRan Inc.. Potencial frente al valor razonable: -10%.": 1795799151.5984306,
 "★ CVX: señal técnica Neutral|Chevron Corporation. Antes: Compra.": 1795800273.664025,
 "★ AMD: Sobrevalorado → Caro|Advanced Micro Devices, Inc.. Potencial frente al valor razonable: -33%.": 1795801341.3449247,
 "★ DE: señal técnica Neutral|Deere & Company. Antes: Compra.": 1795801341.3449247,
@@ -65,5 +57,8 @@
 "★ BAC: Razonable → Infravalorado|Bank of America Corporation. Potencial frente al valor razonable: +10%.": 1796136186.5490904,
 "★ CRM: Infravalorado → Ganga|Salesforce, Inc.. Potencial frente al valor razonable: +33%.": 1796136660.9345007,
 "★ QCOM: señal técnica Compra|QUALCOMM Incorporated. Antes: Neutral.": 1796136660.9345007,
-"★ REP.MC: señal técnica Compra|Repsol, S.A.. Antes: Venta.": 1796136660.9345007
+"★ REP.MC: señal técnica Compra|Repsol, S.A.. Antes: Venta.": 1796136660.9345007,
+"★ BA: señal técnica Neutral|The Boeing Company. Antes: Venta.": 1796144835.569386,
+"★ REP.MC: señal técnica Venta|Repsol, S.A.. Antes: Compra.": 1796144835.569386,
+"SCYR.MC: Infravalorado → Ganga|Sacyr, S.A.. Potencial frente al valor razonable: +31%.": 1796144835.569386
 }
