@@ -1,12 +1,4 @@
 {
-"★ NVDA: señal técnica Venta fuerte|NVIDIA Corporation. Antes: Venta.": 1795790726.310735,
-"★ META: señal técnica Neutral|Meta Platforms, Inc.. Antes: Venta.": 1795790726.310735,
-"★ ARM: señal técnica Venta|Arm Holdings plc. Antes: Venta fuerte.": 1795790726.310735,
-"★ QCOM: señal técnica Compra|QUALCOMM Incorporated. Antes: Venta.": 1795790726.310735,
-"★ TSLA: señal técnica Compra|Tesla, Inc.. Antes: Venta.": 1795790726.310735,
-"★ NOC: señal técnica Compra|Northrop Grumman Corporation. Antes: Neutral.": 1795790726.310735,
-"★ CVX: señal técnica Compra|Chevron Corporation. Antes: Venta.": 1795790726.310735,
-"★ LOG.MC: Infravalorado → Ganga|Logista Integral, S.A.. Potencial frente al valor razonable: +42%.": 1795790726.310735,
 "★ DE: señal técnica Neutral|Deere & Company. Antes: Venta.": 1795791084.8956192,
 "★ SAN.MC: señal técnica Neutral|Banco Santander, S.A.. Antes: Compra.": 1795791084.8956192,
 "★ TEF.MC: señal técnica Neutral|Telefónica, S.A.. Antes: Venta.": 1795791084.8956192,
@@ -70,5 +62,8 @@
 "AMS.MC: Infravalorado → Ganga|Amadeus IT Group, S.A.. Potencial frente al valor razonable: +32%.": 1796135796.4870512,
 "★ AMZN: señal técnica Neutral|Amazon.com, Inc.. Antes: Venta.": 1796136186.5490904,
 "★ QCOM: señal técnica Neutral|QUALCOMM Incorporated. Antes: Compra.": 1796136186.5490904,
-"★ BAC: Razonable → Infravalorado|Bank of America Corporation. Potencial frente al valor razonable: +10%.": 1796136186.5490904
+"★ BAC: Razonable → Infravalorado|Bank of America Corporation. Potencial frente al valor razonable: +10%.": 1796136186.5490904,
+"★ CRM: Infravalorado → Ganga|Salesforce, Inc.. Potencial frente al valor razonable: +33%.": 1796136660.9345007,
+"★ QCOM: señal técnica Compra|QUALCOMM Incorporated. Antes: Neutral.": 1796136660.9345007,
+"★ REP.MC: señal técnica Compra|Repsol, S.A.. Antes: Venta.": 1796136660.9345007
 }
