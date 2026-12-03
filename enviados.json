@@ -94,5 +94,15 @@
 "★ SAN.MC: señal técnica Compra|Banco Santander, S.A.. Antes: Neutral.": 1796291534.2884967,
 "★ SAN.MC: señal técnica Venta|Banco Santander, S.A.. Antes: Compra.": 1796307063.2431374,
 "★ TEF.MC: señal técnica Venta fuerte|Telefónica, S.A.. Antes: Compra.": 1796307063.2431374,
-"★ SAN.MC: señal técnica Neutral|Banco Santander, S.A.. Antes: Venta.": 1796307886.9944682
+"★ SAN.MC: señal técnica Neutral|Banco Santander, S.A.. Antes: Venta.": 1796307886.9944682,
+"★ NVDA: Sobrevalorado → Razonable|NVIDIA Corporation. Potencial frente al valor razonable: -7%.": 1796308654.6782024,
+"★ AMZN: señal técnica Compra|Amazon.com, Inc.. Antes: Compra fuerte.": 1796308654.6782024,
+"★ AMD: Sobrevalorado → Caro|Advanced Micro Devices, Inc.. Potencial frente al valor razonable: -32%.": 1796308654.6782024,
+"★ AMD: señal técnica Neutral|Advanced Micro Devices, Inc.. Antes: Venta.": 1796308654.6782024,
+"★ ADBE: Razonable → Infravalorado|Adobe Inc.. Potencial frente al valor razonable: +13%.": 1796308654.6782024,
+"★ CRWD: señal técnica Compra fuerte|CrowdStrike Holdings, Inc.. Antes: Compra.": 1796308654.6782024,
+"★ TSLA: señal técnica Compra fuerte|Tesla, Inc.. Antes: Compra.": 1796308654.6782024,
+"★ NEM: señal técnica Compra|Newmont Corporation. Antes: Venta.": 1796308654.6782024,
+"★ BAC: Razonable → Infravalorado|Bank of America Corporation. Potencial frente al valor razonable: +12%.": 1796308654.6782024,
+"BKNG: Infravalorado → Ganga|Booking Holdings Inc.. Potencial frente al valor razonable: +31%.": 1796308654.6782024
 }
