@@ -1,14 +1,4 @@
 {
-"★ NVDA: señal técnica Venta|NVIDIA Corporation. Antes: Venta fuerte.": 1796049902.6067784,
-"★ AMZN: señal técnica Compra|Amazon.com, Inc.. Antes: Venta.": 1796049902.6067784,
-"★ ADBE: Infravalorado → Razonable|Adobe Inc.. Potencial frente al valor razonable: +6%.": 1796049902.6067784,
-"★ BA: Ganga → Infravalorado|The Boeing Company. Potencial frente al valor razonable: +30%.": 1796049902.6067784,
-"★ FCX: señal técnica Venta fuerte|Freeport-McMoRan Inc.. Antes: Venta.": 1796049902.6067784,
-"★ PEP: señal técnica Neutral|PepsiCo, Inc.. Antes: Compra.": 1796049902.6067784,
-"★ T: señal técnica Neutral|AT&T Inc.. Antes: Compra.": 1796049902.6067784,
-"SHEL: Infravalorado → Ganga|Shell plc. Potencial frente al valor razonable: +31%.": 1796049902.6067784,
-"BKNG: Infravalorado → Ganga|Booking Holdings Inc.. Potencial frente al valor razonable: +32%.": 1796049902.6067784,
-"AMS.MC: Infravalorado → Ganga|Amadeus IT Group, S.A.. Potencial frente al valor razonable: +30%.": 1796049902.6067784,
 "★ ADBE: Razonable → Infravalorado|Adobe Inc.. Potencial frente al valor razonable: +24%.": 1796050397.6874578,
 "★ T: señal técnica Compra|AT&T Inc.. Antes: Neutral.": 1796050397.6874578,
 "★ ADBE: Infravalorado → Razonable|Adobe Inc.. Potencial frente al valor razonable: +5%.": 1796058631.9470677,
@@ -111,11 +101,11 @@
 "★ SAN.MC: señal técnica Venta|Banco Santander, S.A.. Antes: Neutral.": 1796375441.770073,
 "★ ADBE: Infravalorado → Razonable|Adobe Inc.. Potencial frente al valor razonable: +10%.": 1796393468.9230678,
 "★ REP.MC: señal técnica Neutral|Repsol, S.A.. Antes: Compra.": 1796394169.7394354,
-"★ MSFT: señal técnica Neutral|Microsoft Corporation. Antes: Venta.": 1796395060.5471256,
-"★ ORCL: señal técnica Venta fuerte|Oracle Corporation. Antes: Venta.": 1796395060.5471256,
-"★ AMD: señal técnica Neutral|Advanced Micro Devices, Inc.. Antes: Compra.": 1796395060.5471256,
-"★ CVX: señal técnica Neutral|Chevron Corporation. Antes: Compra.": 1796395060.5471256,
-"★ REP.MC: señal técnica Compra|Repsol, S.A.. Antes: Neutral.": 1796395060.5471256,
-"★ NEM: señal técnica Compra fuerte|Newmont Corporation. Antes: Compra.": 1796395060.5471256,
-"★ BAC: señal técnica Venta fuerte|Bank of America Corporation. Antes: Venta.": 1796395060.5471256
+"★ MSFT: señal técnica Neutral|Microsoft Corporation. Antes: Venta.": 1796395558.093503,
+"★ ORCL: señal técnica Venta fuerte|Oracle Corporation. Antes: Venta.": 1796395558.093503,
+"★ AMD: señal técnica Neutral|Advanced Micro Devices, Inc.. Antes: Compra.": 1796395558.093503,
+"★ ADBE: Razonable → Infravalorado|Adobe Inc.. Potencial frente al valor razonable: +25%.": 1796395558.093503,
+"★ NEM: señal técnica Compra fuerte|Newmont Corporation. Antes: Compra.": 1796395558.093503,
+"★ BAC: señal técnica Venta fuerte|Bank of America Corporation. Antes: Venta.": 1796395558.093503,
+"SCYR.MC: Infravalorado → Ganga|Sacyr, S.A.. Potencial frente al valor razonable: +30%.": 1796395558.093503
 }
