@@ -1,6 +1,4 @@
 {
-"★ ADBE: Razonable → Infravalorado|Adobe Inc.. Potencial frente al valor razonable: +24%.": 1796050397.6874578,
-"★ T: señal técnica Compra|AT&T Inc.. Antes: Neutral.": 1796050397.6874578,
 "★ ADBE: Infravalorado → Razonable|Adobe Inc.. Potencial frente al valor razonable: +5%.": 1796058631.9470677,
 "★ ASML: señal técnica Venta fuerte|ASML Holding N.V.. Antes: Venta.": 1796058631.9470677,
 "★ QCOM: señal técnica Compra|QUALCOMM Incorporated. Antes: Compra fuerte.": 1796058631.9470677,
@@ -101,11 +99,15 @@
 "★ SAN.MC: señal técnica Venta|Banco Santander, S.A.. Antes: Neutral.": 1796375441.770073,
 "★ ADBE: Infravalorado → Razonable|Adobe Inc.. Potencial frente al valor razonable: +10%.": 1796393468.9230678,
 "★ REP.MC: señal técnica Neutral|Repsol, S.A.. Antes: Compra.": 1796394169.7394354,
-"★ MSFT: señal técnica Neutral|Microsoft Corporation. Antes: Venta.": 1796395558.093503,
-"★ ORCL: señal técnica Venta fuerte|Oracle Corporation. Antes: Venta.": 1796395558.093503,
-"★ AMD: señal técnica Neutral|Advanced Micro Devices, Inc.. Antes: Compra.": 1796395558.093503,
-"★ ADBE: Razonable → Infravalorado|Adobe Inc.. Potencial frente al valor razonable: +25%.": 1796395558.093503,
-"★ NEM: señal técnica Compra fuerte|Newmont Corporation. Antes: Compra.": 1796395558.093503,
-"★ BAC: señal técnica Venta fuerte|Bank of America Corporation. Antes: Venta.": 1796395558.093503,
-"SCYR.MC: Infravalorado → Ganga|Sacyr, S.A.. Potencial frente al valor razonable: +30%.": 1796395558.093503
+"★ MSFT: señal técnica Neutral|Microsoft Corporation. Antes: Venta.": 1796395060.5471256,
+"★ ORCL: señal técnica Venta fuerte|Oracle Corporation. Antes: Venta.": 1796395060.5471256,
+"★ AMD: señal técnica Neutral|Advanced Micro Devices, Inc.. Antes: Compra.": 1796395060.5471256,
+"★ CVX: señal técnica Neutral|Chevron Corporation. Antes: Compra.": 1796395060.5471256,
+"★ REP.MC: señal técnica Compra|Repsol, S.A.. Antes: Neutral.": 1796395060.5471256,
+"★ NEM: señal técnica Compra fuerte|Newmont Corporation. Antes: Compra.": 1796395060.5471256,
+"★ BAC: señal técnica Venta fuerte|Bank of America Corporation. Antes: Venta.": 1796395060.5471256,
+"★ CRM: Ganga → Infravalorado|Salesforce, Inc.. Potencial frente al valor razonable: +29%.": 1796396029.1065624,
+"★ ADBE: Razonable → Infravalorado|Adobe Inc.. Potencial frente al valor razonable: +25%.": 1796396029.1065624,
+"★ CVX: señal técnica Compra|Chevron Corporation. Antes: Neutral.": 1796396029.1065624,
+"★ REP.MC: Ganga → Infravalorado|Repsol, S.A.. Potencial frente al valor razonable: +21%.": 1796396029.1065624
 }
