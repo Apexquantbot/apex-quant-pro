@@ -1,13 +1,4 @@
 {
-"★ AMD: Caro → Sobrevalorado|Advanced Micro Devices, Inc.. Potencial frente al valor razonable: -30%.": 1796288987.6284535,
-"★ ACS.MC: señal técnica Venta|ACS, Actividades de Construcción y Servicios, S.A.. Antes: Neutral.": 1796288987.6284535,
-"★ BBVA.MC: señal técnica Neutral|Banco Bilbao Vizcaya Argentaria, S.A.. Antes: Venta.": 1796288987.6284535,
-"★ SAN.MC: señal técnica Neutral|Banco Santander, S.A.. Antes: Compra.": 1796290548.7509353,
-"★ BBVA.MC: señal técnica Venta|Banco Bilbao Vizcaya Argentaria, S.A.. Antes: Neutral.": 1796290940.6393254,
-"★ AMD: Sobrevalorado → Caro|Advanced Micro Devices, Inc.. Potencial frente al valor razonable: -30%.": 1796291534.2884967,
-"★ SAN.MC: señal técnica Compra|Banco Santander, S.A.. Antes: Neutral.": 1796291534.2884967,
-"★ SAN.MC: señal técnica Venta|Banco Santander, S.A.. Antes: Compra.": 1796307063.2431374,
-"★ TEF.MC: señal técnica Venta fuerte|Telefónica, S.A.. Antes: Compra.": 1796307063.2431374,
 "★ SAN.MC: señal técnica Neutral|Banco Santander, S.A.. Antes: Venta.": 1796307886.9944682,
 "★ NVDA: Sobrevalorado → Razonable|NVIDIA Corporation. Potencial frente al valor razonable: -8%.": 1796308964.1354873,
 "★ AMZN: señal técnica Compra|Amazon.com, Inc.. Antes: Compra fuerte.": 1796308964.1354873,
@@ -56,5 +47,6 @@
 "★ BAC: señal técnica Venta|Bank of America Corporation. Antes: Venta fuerte.": 1796461854.3162997,
 "AMS.MC: Infravalorado → Ganga|Amadeus IT Group, S.A.. Potencial frente al valor razonable: +30%.": 1796461854.3162997,
 "★ REP.MC: Infravalorado → Ganga|Repsol, S.A.. Potencial frente al valor razonable: +35%.": 1796634446.5480614,
-"VWS.CO: Infravalorado → Ganga|Vestas Wind Systems A/S. Potencial frente al valor razonable: +37%.": 1796634446.5480614
+"VWS.CO: Infravalorado → Ganga|Vestas Wind Systems A/S. Potencial frente al valor razonable: +37%.": 1796634446.5480614,
+"★ TEF.MC: señal técnica Neutral|Telefónica, S.A.. Antes: Venta.": 1796653446.8691194
 }
