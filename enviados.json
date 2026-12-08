@@ -52,12 +52,13 @@
 "★ BBVA.MC: señal técnica Venta|Banco Bilbao Vizcaya Argentaria, S.A.. Antes: Neutral.": 1796723678.263719,
 "★ SAB.MC: señal técnica Neutral|Banco de Sabadell, S.A.. Antes: Compra.": 1796739073.5742939,
 "★ SAB.MC: señal técnica Compra|Banco de Sabadell, S.A.. Antes: Neutral.": 1796739808.3907816,
-"★ NVDA: señal técnica Venta fuerte|NVIDIA Corporation. Antes: Venta.": 1796740703.1468303,
-"★ AMZN: Sobrevalorado → Caro|Amazon.com, Inc.. Potencial frente al valor razonable: -30%.": 1796740703.1468303,
-"★ INTC: Razonable → Infravalorado|Intel Corporation. Potencial frente al valor razonable: +11%.": 1796740703.1468303,
-"★ DE: señal técnica Neutral|Deere & Company. Antes: Compra fuerte.": 1796740703.1468303,
-"★ FCX: Sobrevalorado → Razonable|Freeport-McMoRan Inc.. Potencial frente al valor razonable: -7%.": 1796740703.1468303,
-"★ T: señal técnica Venta|AT&T Inc.. Antes: Compra.": 1796740703.1468303,
-"★ TEF.MC: señal técnica Neutral|Telefónica, S.A.. Antes: Compra.": 1796740703.1468303,
-"RIO: Infravalorado → Ganga|Rio Tinto Group. Potencial frente al valor razonable: +34%.": 1796740703.1468303
+"★ NVDA: señal técnica Venta fuerte|NVIDIA Corporation. Antes: Venta.": 1796741182.7048404,
+"★ AMZN: Sobrevalorado → Caro|Amazon.com, Inc.. Potencial frente al valor razonable: -31%.": 1796741182.7048404,
+"★ AMZN: señal técnica Compra|Amazon.com, Inc.. Antes: Venta.": 1796741182.7048404,
+"★ META: señal técnica Compra fuerte|Meta Platforms, Inc.. Antes: Compra.": 1796741182.7048404,
+"★ INTC: Razonable → Infravalorado|Intel Corporation. Potencial frente al valor razonable: +12%.": 1796741182.7048404,
+"★ DE: señal técnica Compra|Deere & Company. Antes: Compra fuerte.": 1796741182.7048404,
+"★ T: señal técnica Venta|AT&T Inc.. Antes: Compra.": 1796741182.7048404,
+"SMCI: Infravalorado → Ganga|Super Micro Computer, Inc.. Potencial frente al valor razonable: +31%.": 1796741182.7048404,
+"RIO: Infravalorado → Ganga|Rio Tinto Group. Potencial frente al valor razonable: +34%.": 1796741182.7048404
 }
