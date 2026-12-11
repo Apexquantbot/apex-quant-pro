@@ -1,10 +1,4 @@
 {
-"★ MSFT: señal técnica Venta|Microsoft Corporation. Antes: Neutral.": 1796655278.5559473,
-"★ AMZN: señal técnica Neutral|Amazon.com, Inc.. Antes: Venta.": 1796655278.5559473,
-"★ TEF.MC: señal técnica Compra|Telefónica, S.A.. Antes: Neutral.": 1796655278.5559473,
-"★ REP.MC: Ganga → Infravalorado|Repsol, S.A.. Potencial frente al valor razonable: +22%.": 1796663288.918944,
-"★ NEM: señal técnica Compra|Newmont Corporation. Antes: Compra fuerte.": 1796663288.918944,
-"RIO: Infravalorado → Ganga|Rio Tinto Group. Potencial frente al valor razonable: +30%.": 1796663288.918944,
 "SHEL: Infravalorado → Ganga|Shell plc. Potencial frente al valor razonable: +35%.": 1796664188.9716766,
 "★ AMZN: señal técnica Venta|Amazon.com, Inc.. Antes: Neutral.": 1796665157.4583814,
 "BKNG: Infravalorado → Ganga|Booking Holdings Inc.. Potencial frente al valor razonable: +30%.": 1796666009.9398685,
@@ -123,5 +117,8 @@
 "★ SAN.MC: señal técnica Venta|Banco Santander, S.A.. Antes: Venta fuerte.": 1796999980.251759,
 "TM: Infravalorado → Ganga|Toyota Motor Corporation. Potencial frente al valor razonable: +42%.": 1796999980.251759,
 "F: Infravalorado → Ganga|Ford Motor Company. Potencial frente al valor razonable: +52%.": 1796999980.251759,
-"★ T: señal técnica Venta|AT&T Inc.. Antes: Venta fuerte.": 1797000845.2067196
+"★ T: señal técnica Venta|AT&T Inc.. Antes: Venta fuerte.": 1797000845.2067196,
+"★ CRWD: señal técnica Compra|CrowdStrike Holdings, Inc.. Antes: Neutral.": 1797008908.471106,
+"★ T: señal técnica Neutral|AT&T Inc.. Antes: Venta.": 1797008908.471106,
+"NTGY.MC: Infravalorado → Ganga|Naturgy Energy Group, S.A.. Potencial frente al valor razonable: +30%.": 1797008908.471106
 }
