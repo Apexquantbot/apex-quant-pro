@@ -1,9 +1,4 @@
 {
-"★ META: señal técnica Compra|Meta Platforms, Inc.. Antes: Neutral.": 1796654289.0065708,
-"★ AMD: Caro → Sobrevalorado|Advanced Micro Devices, Inc.. Potencial frente al valor razonable: -28%.": 1796654289.0065708,
-"★ AMD: señal técnica Venta|Advanced Micro Devices, Inc.. Antes: Neutral.": 1796654289.0065708,
-"★ INTC: Razonable → Infravalorado|Intel Corporation. Potencial frente al valor razonable: +10%.": 1796654289.0065708,
-"★ TSLA: señal técnica Venta|Tesla, Inc.. Antes: Compra fuerte.": 1796654289.0065708,
 "★ MSFT: señal técnica Venta|Microsoft Corporation. Antes: Neutral.": 1796655278.5559473,
 "★ AMZN: señal técnica Neutral|Amazon.com, Inc.. Antes: Venta.": 1796655278.5559473,
 "★ TEF.MC: señal técnica Compra|Telefónica, S.A.. Antes: Neutral.": 1796655278.5559473,
@@ -121,5 +116,11 @@
 "RIO: Infravalorado → Ganga|Rio Tinto Group. Potencial frente al valor razonable: +36%.": 1796980848.8812816,
 "★ CABK.MC: Infravalorado → Razonable|CaixaBank, S.A.. Potencial frente al valor razonable: +2%.": 1796982650.316201,
 "CIE.MC: Infravalorado → Ganga|CIE Automotive, S.A.. Potencial frente al valor razonable: +39%.": 1796982650.316201,
-"★ CABK.MC: Razonable → Infravalorado|CaixaBank, S.A.. Potencial frente al valor razonable: +25%.": 1796998414.0151386
+"★ CABK.MC: Razonable → Infravalorado|CaixaBank, S.A.. Potencial frente al valor razonable: +25%.": 1796998414.0151386,
+"★ CRWD: señal técnica Neutral|CrowdStrike Holdings, Inc.. Antes: Compra.": 1796999980.251759,
+"★ DE: señal técnica Venta|Deere & Company. Antes: Neutral.": 1796999980.251759,
+"★ CVX: señal técnica Venta|Chevron Corporation. Antes: Neutral.": 1796999980.251759,
+"★ SAN.MC: señal técnica Venta|Banco Santander, S.A.. Antes: Venta fuerte.": 1796999980.251759,
+"TM: Infravalorado → Ganga|Toyota Motor Corporation. Potencial frente al valor razonable: +42%.": 1796999980.251759,
+"F: Infravalorado → Ganga|Ford Motor Company. Potencial frente al valor razonable: +52%.": 1796999980.251759
 }
