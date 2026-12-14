@@ -1,9 +1,4 @@
 {
-"★ NVDA: señal técnica Venta|NVIDIA Corporation. Antes: Venta fuerte.": 1796913825.994548,
-"★ AMZN: señal técnica Neutral|Amazon.com, Inc.. Antes: Compra.": 1796913825.994548,
-"★ QCOM: señal técnica Venta fuerte|QUALCOMM Incorporated. Antes: Venta.": 1796913825.994548,
-"★ PEP: señal técnica Venta fuerte|PepsiCo, Inc.. Antes: Venta.": 1796913825.994548,
-"★ T: señal técnica Venta fuerte|AT&T Inc.. Antes: Venta.": 1796913825.994548,
 "★ AMZN: señal técnica Compra|Amazon.com, Inc.. Antes: Neutral.": 1796914363.1217585,
 "★ DE: señal técnica Compra|Deere & Company. Antes: Compra fuerte.": 1796914363.1217585,
 "★ CVX: señal técnica Neutral|Chevron Corporation. Antes: Compra.": 1796914363.1217585,
@@ -65,7 +60,9 @@
 "★ LOG.MC: Ganga → Infravalorado|Logista Integral, S.A.. Potencial frente al valor razonable: +29%.": 1797241835.2684696,
 "CIE.MC: Infravalorado → Ganga|CIE Automotive, S.A.. Potencial frente al valor razonable: +36%.": 1797241835.2684696,
 "MAP.MC: Infravalorado → Ganga|Mapfre, S.A.. Potencial frente al valor razonable: +30%.": 1797241835.2684696,
-"★ ORCL: señal técnica Venta|Oracle Corporation. Antes: Venta fuerte.": 1797259088.3834348,
-"★ NEM: señal técnica Venta|Newmont Corporation. Antes: Neutral.": 1797259088.3834348,
-"★ PEP: señal técnica Venta|PepsiCo, Inc.. Antes: Venta fuerte.": 1797259088.3834348
+"★ AMZN: Sobrevalorado → Caro|Amazon.com, Inc.. Potencial frente al valor razonable: -30%.": 1797259642.3310208,
+"★ ORCL: señal técnica Venta|Oracle Corporation. Antes: Venta fuerte.": 1797259642.3310208,
+"★ NEM: señal técnica Venta|Newmont Corporation. Antes: Neutral.": 1797259642.3310208,
+"★ PEP: señal técnica Venta|PepsiCo, Inc.. Antes: Venta fuerte.": 1797259642.3310208,
+"SMCI: Sobrevalorado → Ganga|Super Micro Computer, Inc.. Potencial frente al valor razonable: +35%.": 1797259642.3310208
 }
