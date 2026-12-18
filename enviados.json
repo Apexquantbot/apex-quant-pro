@@ -1,6 +1,4 @@
 {
-"★ LOG.MC: Infravalorado → Ganga|Logista Integral, S.A.. Potencial frente al valor razonable: +30%.": 1797239386.0031707,
-"NTGY.MC: Infravalorado → Ganga|Naturgy Energy Group, S.A.. Potencial frente al valor razonable: +31%.": 1797239386.0031707,
 "★ LOG.MC: Ganga → Infravalorado|Logista Integral, S.A.. Potencial frente al valor razonable: +29%.": 1797241835.2684696,
 "CIE.MC: Infravalorado → Ganga|CIE Automotive, S.A.. Potencial frente al valor razonable: +36%.": 1797241835.2684696,
 "MAP.MC: Infravalorado → Ganga|Mapfre, S.A.. Potencial frente al valor razonable: +30%.": 1797241835.2684696,
@@ -166,5 +164,15 @@
 "★ T: señal técnica Neutral|AT&T Inc.. Antes: Venta.": 1797541804.4853837,
 "★ ORCL sube un 6.8% hoy|Oracle Corporation cierra en 120.08 USD.": 1797542490.0671365,
 "★ ORCL sube un 6.8% hoy|Oracle Corporation cierra en 120.01 USD.": 1797543783.6417887,
-"VALE: Infravalorado → Ganga|Vale S.A.. Potencial frente al valor razonable: +57%.": 1797543783.6417887
+"VALE: Infravalorado → Ganga|Vale S.A.. Potencial frente al valor razonable: +57%.": 1797543783.6417887,
+"★ MSFT: Razonable → Sobrevalorado|Microsoft Corporation. Potencial frente al valor razonable: -12%.": 1797585413.7349982,
+"★ AMZN: Caro → Sobrevalorado|Amazon.com, Inc.. Potencial frente al valor razonable: -28%.": 1797585413.7349982,
+"★ CRM: Razonable → Ganga|Salesforce, Inc.. Potencial frente al valor razonable: +44%.": 1797585413.7349982,
+"★ ADBE: Caro → Infravalorado|Adobe Inc.. Potencial frente al valor razonable: +14%.": 1797585413.7349982,
+"★ CVX: Razonable → Infravalorado|Chevron Corporation. Potencial frente al valor razonable: +11%.": 1797585413.7349982,
+"★ SCCO: Sobrevalorado → Caro|Southern Copper Corporation. Potencial frente al valor razonable: -32%.": 1797585413.7349982,
+"★ SAB.MC: Infravalorado → Razonable|Banco de Sabadell, S.A.. Potencial frente al valor razonable: +10%.": 1797585413.7349982,
+"TM: Infravalorado → Ganga|Toyota Motor Corporation. Potencial frente al valor razonable: +43%.": 1797585413.7349982,
+"UNH: Infravalorado → Ganga|UnitedHealth Group Incorporated. Potencial frente al valor razonable: +30%.": 1797585413.7349982,
+"VZ: Infravalorado → Ganga|Verizon Communications Inc.. Potencial frente al valor razonable: +33%.": 1797585413.7349982
 }
