@@ -1,7 +1,4 @@
 {
-"★ ORCL: señal técnica Venta|Oracle Corporation. Antes: Venta fuerte.": 1797259088.3834348,
-"★ NEM: señal técnica Venta|Newmont Corporation. Antes: Neutral.": 1797259088.3834348,
-"★ PEP: señal técnica Venta|PepsiCo, Inc.. Antes: Venta fuerte.": 1797259088.3834348,
 "★ NVDA: señal técnica Venta|NVIDIA Corporation. Antes: Venta fuerte.": 1797260015.920021,
 "★ AMZN: Sobrevalorado → Caro|Amazon.com, Inc.. Potencial frente al valor razonable: -30%.": 1797260015.920021,
 "SMCI: Sobrevalorado → Ganga|Super Micro Computer, Inc.. Potencial frente al valor razonable: +33%.": 1797260015.920021,
@@ -174,5 +171,11 @@
 "UNH: Infravalorado → Ganga|UnitedHealth Group Incorporated. Potencial frente al valor razonable: +30%.": 1797588116.334208,
 "MAP.MC: Infravalorado → Ganga|Mapfre, S.A.. Potencial frente al valor razonable: +45%.": 1797588116.334208,
 "★ CVX: Infravalorado → Razonable|Chevron Corporation. Potencial frente al valor razonable: +9%.": 1797602999.893882,
-"SHEL: Infravalorado → Ganga|Shell plc. Potencial frente al valor razonable: +34%.": 1797603949.8201141
+"SHEL: Infravalorado → Ganga|Shell plc. Potencial frente al valor razonable: +34%.": 1797603949.8201141,
+"★ MSFT: Sobrevalorado → Razonable|Microsoft Corporation. Potencial frente al valor razonable: -4%.": 1797604834.6310704,
+"★ AMZN: señal técnica Compra fuerte|Amazon.com, Inc.. Antes: Compra.": 1797604834.6310704,
+"★ QCOM: señal técnica Neutral|QUALCOMM Incorporated. Antes: Compra.": 1797604834.6310704,
+"★ CRWD: señal técnica Compra fuerte|CrowdStrike Holdings, Inc.. Antes: Compra.": 1797604834.6310704,
+"★ BAC: señal técnica Venta|Bank of America Corporation. Antes: Venta fuerte.": 1797604834.6310704,
+"★ T: señal técnica Compra|AT&T Inc.. Antes: Neutral.": 1797604834.6310704
 }
