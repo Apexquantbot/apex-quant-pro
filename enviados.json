@@ -1,6 +1,4 @@
 {
-"CIE.MC: Infravalorado → Ganga|CIE Automotive, S.A.. Potencial frente al valor razonable: +38%.": 1797499551.4405575,
-"★ ACS.MC: señal técnica Neutral|ACS, Actividades de Construcción y Servicios, S.A.. Antes: Venta.": 1797501243.3960986,
 "★ ACS.MC: señal técnica Venta|ACS, Actividades de Construcción y Servicios, S.A.. Antes: Neutral.": 1797516648.43946,
 "★ LOG.MC: señal técnica Neutral|Logista Integral, S.A.. Antes: Compra.": 1797517551.445776,
 "CIE.MC: Infravalorado → Ganga|CIE Automotive, S.A.. Potencial frente al valor razonable: +39%.": 1797517551.445776,
@@ -71,5 +69,7 @@
 "STLA: Infravalorado → Ganga|Stellantis N.V.. Potencial frente al valor razonable: +30%.": 1797628911.2664125,
 "SHEL: Infravalorado → Ganga|Shell plc. Potencial frente al valor razonable: +33%.": 1797630258.3284461,
 "★ LOG.MC: Ganga → Infravalorado|Logista Integral, S.A.. Potencial frente al valor razonable: +27%.": 1797844070.5487192,
-"★ LOG.MC: señal técnica Venta|Logista Integral, S.A.. Antes: Compra.": 1797844070.5487192
+"★ LOG.MC: señal técnica Venta|Logista Integral, S.A.. Antes: Compra.": 1797844070.5487192,
+"★ REP.MC: señal técnica Compra|Repsol, S.A.. Antes: Venta.": 1797862193.7629511,
+"★ LOG.MC: Infravalorado → Ganga|Logista Integral, S.A.. Potencial frente al valor razonable: +30%.": 1797862193.7629511
 }
