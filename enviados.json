@@ -1,13 +1,4 @@
 {
-"★ CRM: Razonable → Infravalorado|Salesforce, Inc.. Potencial frente al valor razonable: +11%.": 1797518361.8044262,
-"★ ARM: señal técnica Neutral|Arm Holdings plc. Antes: Venta.": 1797518361.8044262,
-"★ ASML: señal técnica Neutral|ASML Holding N.V.. Antes: Venta.": 1797518361.8044262,
-"★ INTC: Infravalorado → Razonable|Intel Corporation. Potencial frente al valor razonable: +10%.": 1797518361.8044262,
-"★ QCOM: señal técnica Venta|QUALCOMM Incorporated. Antes: Venta fuerte.": 1797518361.8044262,
-"★ SCCO: señal técnica Venta|Southern Copper Corporation. Antes: Venta fuerte.": 1797518361.8044262,
-"★ LOG.MC: señal técnica Compra|Logista Integral, S.A.. Antes: Neutral.": 1797518361.8044262,
-"MRK: Infravalorado → Ganga|Merck & Co., Inc.. Potencial frente al valor razonable: +34%.": 1797518361.8044262,
-"AMGN: Infravalorado → Ganga|Amgen Inc.. Potencial frente al valor razonable: +30%.": 1797518361.8044262,
 "★ CRWD: señal técnica Compra|CrowdStrike Holdings, Inc.. Antes: Venta.": 1797519401.5543892,
 "ACN: Infravalorado → Ganga|Accenture plc. Potencial frente al valor razonable: +32%.": 1797519401.5543892,
 "★ ORCL: señal técnica Compra|Oracle Corporation. Antes: Neutral.": 1797527279.1454766,
@@ -70,8 +61,11 @@
 "★ REP.MC: señal técnica Compra|Repsol, S.A.. Antes: Venta.": 1797862193.7629511,
 "★ LOG.MC: Infravalorado → Ganga|Logista Integral, S.A.. Potencial frente al valor razonable: +30%.": 1797862193.7629511,
 "★ REP.MC: señal técnica Neutral|Repsol, S.A.. Antes: Compra.": 1797862898.7181797,
-"★ MSFT: señal técnica Compra|Microsoft Corporation. Antes: Venta.": 1797863880.8442817,
-"★ TSLA: señal técnica Compra fuerte|Tesla, Inc.. Antes: Compra.": 1797863880.8442817,
-"★ NOC: señal técnica Compra|Northrop Grumman Corporation. Antes: Venta.": 1797863880.8442817,
-"VWS.CO: Infravalorado → Ganga|Vestas Wind Systems A/S. Potencial frente al valor razonable: +31%.": 1797863880.8442817
+"★ MSFT: señal técnica Compra|Microsoft Corporation. Antes: Venta.": 1797864294.0035095,
+"★ AMZN: Sobrevalorado → Caro|Amazon.com, Inc.. Potencial frente al valor razonable: -30%.": 1797864294.0035095,
+"★ INTC: Razonable → Infravalorado|Intel Corporation. Potencial frente al valor razonable: +11%.": 1797864294.0035095,
+"★ TSLA: señal técnica Compra fuerte|Tesla, Inc.. Antes: Compra.": 1797864294.0035095,
+"★ NOC: señal técnica Compra|Northrop Grumman Corporation. Antes: Venta.": 1797864294.0035095,
+"★ PEP: señal técnica Venta|PepsiCo, Inc.. Antes: Neutral.": 1797864294.0035095,
+"VWS.CO: Infravalorado → Ganga|Vestas Wind Systems A/S. Potencial frente al valor razonable: +31%.": 1797864294.0035095
 }
