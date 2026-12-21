@@ -1,6 +1,4 @@
 {
-"★ LOG.MC: señal técnica Neutral|Logista Integral, S.A.. Antes: Compra.": 1797517551.445776,
-"CIE.MC: Infravalorado → Ganga|CIE Automotive, S.A.. Potencial frente al valor razonable: +39%.": 1797517551.445776,
 "★ CRM: Razonable → Infravalorado|Salesforce, Inc.. Potencial frente al valor razonable: +11%.": 1797518361.8044262,
 "★ ARM: señal técnica Neutral|Arm Holdings plc. Antes: Venta.": 1797518361.8044262,
 "★ ASML: señal técnica Neutral|ASML Holding N.V.. Antes: Venta.": 1797518361.8044262,
@@ -71,5 +69,9 @@
 "★ LOG.MC: señal técnica Venta|Logista Integral, S.A.. Antes: Compra.": 1797844070.5487192,
 "★ REP.MC: señal técnica Compra|Repsol, S.A.. Antes: Venta.": 1797862193.7629511,
 "★ LOG.MC: Infravalorado → Ganga|Logista Integral, S.A.. Potencial frente al valor razonable: +30%.": 1797862193.7629511,
-"★ REP.MC: señal técnica Neutral|Repsol, S.A.. Antes: Compra.": 1797862898.7181797
+"★ REP.MC: señal técnica Neutral|Repsol, S.A.. Antes: Compra.": 1797862898.7181797,
+"★ MSFT: señal técnica Compra|Microsoft Corporation. Antes: Venta.": 1797863880.8442817,
+"★ TSLA: señal técnica Compra fuerte|Tesla, Inc.. Antes: Compra.": 1797863880.8442817,
+"★ NOC: señal técnica Compra|Northrop Grumman Corporation. Antes: Venta.": 1797863880.8442817,
+"VWS.CO: Infravalorado → Ganga|Vestas Wind Systems A/S. Potencial frente al valor razonable: +31%.": 1797863880.8442817
 }
