@@ -1,10 +1,4 @@
 {
-"★ MSFT: Sobrevalorado → Razonable|Microsoft Corporation. Potencial frente al valor razonable: -4%.": 1797604834.6310704,
-"★ AMZN: señal técnica Compra fuerte|Amazon.com, Inc.. Antes: Compra.": 1797604834.6310704,
-"★ QCOM: señal técnica Neutral|QUALCOMM Incorporated. Antes: Compra.": 1797604834.6310704,
-"★ CRWD: señal técnica Compra fuerte|CrowdStrike Holdings, Inc.. Antes: Compra.": 1797604834.6310704,
-"★ BAC: señal técnica Venta|Bank of America Corporation. Antes: Venta fuerte.": 1797604834.6310704,
-"★ T: señal técnica Compra|AT&T Inc.. Antes: Neutral.": 1797604834.6310704,
 "★ TSLA: señal técnica Compra|Tesla, Inc.. Antes: Venta.": 1797605857.1210792,
 "★ ARM: señal técnica Compra|Arm Holdings plc. Antes: Neutral.": 1797613878.2828658,
 "★ CAT: señal técnica Neutral|Caterpillar Inc.. Antes: Venta.": 1797613878.2828658,
@@ -65,5 +59,6 @@
 "★ BA: señal técnica Venta|The Boeing Company. Antes: Venta fuerte.": 1797950170.568501,
 "★ CVX: señal técnica Compra|Chevron Corporation. Antes: Venta.": 1797950170.568501,
 "★ PEP: señal técnica Neutral|PepsiCo, Inc.. Antes: Venta fuerte.": 1797950170.568501,
-"★ ACS.MC: señal técnica Neutral|ACS, Actividades de Construcción y Servicios, S.A.. Antes: Venta.": 1797950170.568501
+"★ ACS.MC: señal técnica Neutral|ACS, Actividades de Construcción y Servicios, S.A.. Antes: Venta.": 1797950170.568501,
+"★ ORCL: señal técnica Compra|Oracle Corporation. Antes: Neutral.": 1797950754.4263146
 }
