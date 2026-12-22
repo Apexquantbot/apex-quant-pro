@@ -1,12 +1,4 @@
 {
-"★ ARM: señal técnica Compra|Arm Holdings plc. Antes: Neutral.": 1797613878.2828658,
-"★ CAT: señal técnica Neutral|Caterpillar Inc.. Antes: Venta.": 1797613878.2828658,
-"★ CVX: Infravalorado → Razonable|Chevron Corporation. Potencial frente al valor razonable: +10%.": 1797613878.2828658,
-"★ PEP: señal técnica Compra|PepsiCo, Inc.. Antes: Neutral.": 1797613878.2828658,
-"VWS.CO: Infravalorado → Ganga|Vestas Wind Systems A/S. Potencial frente al valor razonable: +30%.": 1797613878.2828658,
-"ALB: Infravalorado → Ganga|Albemarle Corporation. Potencial frente al valor razonable: +31%.": 1797613878.2828658,
-"★ INTC: Razonable → Infravalorado|Intel Corporation. Potencial frente al valor razonable: +10%.": 1797614551.4294517,
-"★ CVX: Razonable → Infravalorado|Chevron Corporation. Potencial frente al valor razonable: +10%.": 1797614551.4294517,
 "★ CVX: Infravalorado → Razonable|Chevron Corporation. Potencial frente al valor razonable: +8%.": 1797615998.6267426,
 "★ CRWD sube un 5.8% hoy|CrowdStrike Holdings, Inc. cierra en 255.14 USD.": 1797628125.8113446,
 "★ CAT: señal técnica Venta|Caterpillar Inc.. Antes: Neutral.": 1797628125.8113446,
@@ -61,5 +53,7 @@
 "★ ACS.MC: señal técnica Neutral|ACS, Actividades de Construcción y Servicios, S.A.. Antes: Venta.": 1797950170.568501,
 "★ NEM: señal técnica Neutral|Newmont Corporation. Antes: Venta.": 1797951145.6914482,
 "★ NEM: señal técnica Venta|Newmont Corporation. Antes: Neutral.": 1797959277.421258,
-"★ PEP: señal técnica Neutral|PepsiCo, Inc.. Antes: Venta.": 1797959277.421258
+"★ PEP: señal técnica Neutral|PepsiCo, Inc.. Antes: Venta.": 1797959277.421258,
+"★ ADBE: señal técnica Venta fuerte|Adobe Inc.. Antes: Venta.": 1797960989.6727037,
+"AMS.MC: Infravalorado → Ganga|Amadeus IT Group, S.A.. Potencial frente al valor razonable: +30%.": 1797960989.6727037
 }
