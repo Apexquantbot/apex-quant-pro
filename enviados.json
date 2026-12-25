@@ -1,6 +1,4 @@
 {
-"★ REP.MC: señal técnica Compra|Repsol, S.A.. Antes: Venta.": 1797862193.7629511,
-"★ LOG.MC: Infravalorado → Ganga|Logista Integral, S.A.. Potencial frente al valor razonable: +30%.": 1797862193.7629511,
 "★ REP.MC: señal técnica Neutral|Repsol, S.A.. Antes: Compra.": 1797862898.7181797,
 "★ MSFT: señal técnica Compra|Microsoft Corporation. Antes: Venta.": 1797864294.0035095,
 "★ AMZN: Sobrevalorado → Caro|Amazon.com, Inc.. Potencial frente al valor razonable: -30%.": 1797864294.0035095,
@@ -82,5 +80,6 @@
 "★ DE: señal técnica Compra|Deere & Company. Antes: Neutral.": 1798132245.2021563,
 "★ BAC: señal técnica Neutral|Bank of America Corporation. Antes: Venta.": 1798132245.2021563,
 "★ INTC: Razonable → Infravalorado|Intel Corporation. Potencial frente al valor razonable: +10%.": 1798146597.637974,
-"★ ASML: Caro → Sobrevalorado|ASML Holding N.V.. Potencial frente al valor razonable: -30%.": 1798148237.0016425
+"★ ASML: Caro → Sobrevalorado|ASML Holding N.V.. Potencial frente al valor razonable: -30%.": 1798148237.0016425,
+"★ ASML: Sobrevalorado → Caro|ASML Holding N.V.. Potencial frente al valor razonable: -30%.": 1798207886.2887793
 }
